@@ -30,6 +30,13 @@ def render(spec, out_path):
             kind = it["kind"]
             x, y, w, h = (Inches(it["x"]), Inches(it["y"]),
                           Inches(it["w"]), Inches(it["h"]))
+            if kind == "image":
+                import base64
+                import io
+                slide.shapes.add_picture(io.BytesIO(base64.b64decode(it["b64"])), x, y, w, h)
+                continue
+            if kind == "skip":
+                continue
             if kind == "table":
                 frame = slide.shapes.add_table(len(it["cells"]), len(it["col_w"]), x, y, w, h)
                 tbl = frame.table

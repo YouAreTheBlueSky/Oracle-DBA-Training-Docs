@@ -97,7 +97,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 1 / 30",
+         "t": "Slide 1 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -309,7 +309,7 @@
       "color": "C74634",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"肘形接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{46B402C3-24E4-4CBD-AE1A-4B0AF5ADC707}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"9601200\" y=\"3476625\"/><a:ext cx=\"2352675\" cy=\"1476375\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"C74634\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{46B402C3-24E4-4CBD-AE1A-4B0AF5ADC707}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"9601200\" y=\"3476625\"/><a:ext cx=\"2352675\" cy=\"1476375\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"C74634\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 9.167,
@@ -321,7 +321,7 @@
       "color": "C74634",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{8CD1ABE6-6AA3-44EF-9C87-9FA09FB4AD84}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"8382000\" y=\"2857500\"/><a:ext cx=\"1143000\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"C74634\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{8CD1ABE6-6AA3-44EF-9C87-9FA09FB4AD84}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"8382000\" y=\"2857500\"/><a:ext cx=\"1143000\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"C74634\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 4.375,
@@ -333,7 +333,7 @@
       "color": "C74634",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"直線單箭頭接點 9003\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{204B0904-6D01-42BD-8272-1A4C13F96625}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4000500\" y=\"2857500\"/><a:ext cx=\"1047750\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"C74634\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{204B0904-6D01-42BD-8272-1A4C13F96625}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4000500\" y=\"2857500\"/><a:ext cx=\"1047750\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"C74634\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -435,7 +435,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 2 / 30",
+         "t": "Slide 2 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -839,7 +839,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 3 / 30",
+         "t": "Slide 3 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -915,9 +915,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 36.0,
-       "db": true,
-       "dc": "0F172A",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       }
      ]
@@ -953,9 +953,9 @@
          "font": "Microsoft JhengHei"
         }
        ],
-       "dsz": 36.0,
-       "db": true,
-       "dc": "0F172A",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       }
      ]
@@ -976,7 +976,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"直線單箭頭接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{A5E6570C-1666-45DC-8596-1F77A9387B34}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"12525375\" y=\"5191125\"/><a:ext cx=\"0\" cy=\"1047750\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{A5E6570C-1666-45DC-8596-1F77A9387B34}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"12525375\" y=\"5191125\"/><a:ext cx=\"0\" cy=\"1047750\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 2.969,
@@ -988,7 +988,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{2E904B20-B5A2-40C5-BC35-D06EB580D921}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2714625\" y=\"5191125\"/><a:ext cx=\"0\" cy=\"1047750\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{2E904B20-B5A2-40C5-BC35-D06EB580D921}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2714625\" y=\"5191125\"/><a:ext cx=\"0\" cy=\"1047750\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 8.333,
@@ -1000,7 +1000,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"肘形接點 9003\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{E9064752-8DAD-4C6C-B909-6DDDE1AC9450}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2952750\"/><a:ext cx=\"4905375\" cy=\"1143000\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{E9064752-8DAD-4C6C-B909-6DDDE1AC9450}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2952750\"/><a:ext cx=\"4905375\" cy=\"1143000\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 8.333,
@@ -1012,7 +1012,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9005\" name=\"直線單箭頭接點 9004\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{C8FECCCC-EFD7-4CF0-965D-B0BD900DDD4F}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2952750\"/><a:ext cx=\"0\" cy=\"1143000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9005\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{C8FECCCC-EFD7-4CF0-965D-B0BD900DDD4F}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2952750\"/><a:ext cx=\"0\" cy=\"1143000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 2.969,
@@ -1024,7 +1024,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9006\" name=\"肘形接點 9005\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{C7B4890D-51BD-4F40-BAF0-3D6B1246FDE9}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"2714625\" y=\"2952750\"/><a:ext cx=\"4905375\" cy=\"1143000\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9006\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{C7B4890D-51BD-4F40-BAF0-3D6B1246FDE9}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"2714625\" y=\"2952750\"/><a:ext cx=\"4905375\" cy=\"1143000\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 10.417,
@@ -1036,7 +1036,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9007\" name=\"直線單箭頭接點 9006\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{7E91BC2E-1619-4041-B190-D516DD3CCC96}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"9525000\" y=\"2428875\"/><a:ext cx=\"1047750\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9007\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{7E91BC2E-1619-4041-B190-D516DD3CCC96}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"9525000\" y=\"2428875\"/><a:ext cx=\"1047750\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 5.104,
@@ -1048,7 +1048,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9008\" name=\"直線單箭頭接點 9007\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{2A530039-7EB5-4000-B40C-508D71E395A0}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4667250\" y=\"2428875\"/><a:ext cx=\"1047750\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9008\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{2A530039-7EB5-4000-B40C-508D71E395A0}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4667250\" y=\"2428875\"/><a:ext cx=\"1047750\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -1150,7 +1150,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 3 / 30",
+         "t": "Slide 4 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -1770,7 +1770,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 4 / 30",
+         "t": "Slide 5 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -1989,7 +1989,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"直線單箭頭接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{B2075210-102A-4C5E-A0CC-C5E0D7031BBB}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"12477750\" y=\"4095750\"/><a:ext cx=\"0\" cy=\"762000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{B2075210-102A-4C5E-A0CC-C5E0D7031BBB}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"12477750\" y=\"4095750\"/><a:ext cx=\"0\" cy=\"762000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 8.333,
@@ -2001,7 +2001,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{E9BF8153-15C1-46C3-9086-85851D29B9A2}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"4095750\"/><a:ext cx=\"0\" cy=\"762000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{E9BF8153-15C1-46C3-9086-85851D29B9A2}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"4095750\"/><a:ext cx=\"0\" cy=\"762000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 3.021,
@@ -2013,7 +2013,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"直線單箭頭接點 9003\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{FB615675-59ED-437A-9DBE-2A794428968B}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2762250\" y=\"4095750\"/><a:ext cx=\"0\" cy=\"762000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{FB615675-59ED-437A-9DBE-2A794428968B}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2762250\" y=\"4095750\"/><a:ext cx=\"0\" cy=\"762000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 10.521,
@@ -2025,7 +2025,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9005\" name=\"直線單箭頭接點 9004\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{D94A28FA-AEA6-4CD9-99A6-77CB73023FE1}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"9620250\" y=\"3429000\"/><a:ext cx=\"857250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9005\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{D94A28FA-AEA6-4CD9-99A6-77CB73023FE1}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"9620250\" y=\"3429000\"/><a:ext cx=\"857250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 5.208,
@@ -2037,7 +2037,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9006\" name=\"直線單箭頭接點 9005\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{3E9FC2FB-891A-45CE-9F1E-093049DC1F81}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4762500\" y=\"3429000\"/><a:ext cx=\"857250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9006\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{3E9FC2FB-891A-45CE-9F1E-093049DC1F81}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4762500\" y=\"3429000\"/><a:ext cx=\"857250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -2139,7 +2139,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 5 / 30",
+         "t": "Slide 6 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -2727,7 +2727,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 6 / 30",
+         "t": "Slide 7 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -2967,7 +2967,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"直線單箭頭接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{41E96411-B1F9-45D8-9EDE-EAF028C713D5}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"9620250\" y=\"3524250\"/><a:ext cx=\"857250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{41E96411-B1F9-45D8-9EDE-EAF028C713D5}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"9620250\" y=\"3524250\"/><a:ext cx=\"857250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 5.208,
@@ -2979,7 +2979,7 @@
       "color": "2563EB",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{6E59EE39-A94C-49CE-A492-CFBEBB44368C}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4762500\" y=\"3524250\"/><a:ext cx=\"857250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{6E59EE39-A94C-49CE-A492-CFBEBB44368C}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4762500\" y=\"3524250\"/><a:ext cx=\"857250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"2563EB\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -3081,7 +3081,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 7 / 30",
+         "t": "Slide 8 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -3593,7 +3593,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 8 / 30",
+         "t": "Slide 9 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -3646,9 +3646,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -3670,9 +3670,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -3694,9 +3694,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -3718,9 +3718,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -3985,7 +3985,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 9 / 30",
+         "t": "Slide 10 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -4038,9 +4038,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -4126,9 +4126,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -4166,9 +4166,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -4363,7 +4363,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 10 / 30",
+         "t": "Slide 11 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -4416,9 +4416,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -4440,9 +4440,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -4464,9 +4464,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -4488,9 +4488,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -4512,9 +4512,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -4763,7 +4763,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 11 / 30",
+         "t": "Slide 12 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -5137,7 +5137,7 @@
       "color": "0D9488",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"直線單箭頭接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{65B84047-B3B8-4525-B628-8D814E19D358}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2857500\" y=\"5219700\"/><a:ext cx=\"0\" cy=\"447675\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{65B84047-B3B8-4525-B628-8D814E19D358}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2857500\" y=\"5219700\"/><a:ext cx=\"0\" cy=\"447675\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 3.125,
@@ -5149,7 +5149,7 @@
       "color": "0D9488",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{3815261B-8FA1-4D42-B3DA-6EC353024013}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2857500\" y=\"3933825\"/><a:ext cx=\"0\" cy=\"447675\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{3815261B-8FA1-4D42-B3DA-6EC353024013}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2857500\" y=\"3933825\"/><a:ext cx=\"0\" cy=\"447675\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 3.125,
@@ -5161,7 +5161,7 @@
       "color": "0D9488",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"直線單箭頭接點 9003\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{B30ED98D-18E1-4F34-A027-2418705089E6}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2857500\" y=\"2647950\"/><a:ext cx=\"0\" cy=\"447675\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{B30ED98D-18E1-4F34-A027-2418705089E6}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"2857500\" y=\"2647950\"/><a:ext cx=\"0\" cy=\"447675\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -5263,7 +5263,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 12 / 30",
+         "t": "Slide 13 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -5755,7 +5755,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 13 / 30",
+         "t": "Slide 14 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -6085,7 +6085,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 14 / 30",
+         "t": "Slide 15 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -6449,7 +6449,7 @@
       "color": "0D9488",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"肘形接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{E9EBA30D-4421-4DD1-A528-926A2FBD5382}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2647950\"/><a:ext cx=\"3667125\" cy=\"733425\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{E9EBA30D-4421-4DD1-A528-926A2FBD5382}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2647950\"/><a:ext cx=\"3667125\" cy=\"733425\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 4.323,
@@ -6461,7 +6461,7 @@
       "color": "0D9488",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"肘形接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{56B89D36-AF51-4FEE-AE11-EC26FEFD6354}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"3952875\" y=\"2647950\"/><a:ext cx=\"3667125\" cy=\"733425\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{56B89D36-AF51-4FEE-AE11-EC26FEFD6354}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"3952875\" y=\"2647950\"/><a:ext cx=\"3667125\" cy=\"733425\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -6563,7 +6563,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 15 / 30",
+         "t": "Slide 16 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -6975,7 +6975,7 @@
       "color": "0D9488",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"直線單箭頭接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{4DDA6722-C855-441D-9AC8-2947655C4E65}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"11430000\" y=\"4000500\"/><a:ext cx=\"0\" cy=\"1143000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{4DDA6722-C855-441D-9AC8-2947655C4E65}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"11430000\" y=\"4000500\"/><a:ext cx=\"0\" cy=\"1143000\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 7.396,
@@ -6987,7 +6987,7 @@
       "color": "0D9488",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{CCD9B819-91DF-495F-B899-9DD186EED963}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"6762750\" y=\"3048000\"/><a:ext cx=\"1619250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{CCD9B819-91DF-495F-B899-9DD186EED963}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"6762750\" y=\"3048000\"/><a:ext cx=\"1619250\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"0D9488\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -7089,7 +7089,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 16 / 30",
+         "t": "Slide 17 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -7547,7 +7547,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 17 / 30",
+         "t": "Slide 18 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -8039,7 +8039,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 18 / 30",
+         "t": "Slide 19 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -8325,7 +8325,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"肘形接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{C40238A0-A111-4DDA-8061-FCDF5BBF9F55}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipV=\"1\"><a:off x=\"4476750\" y=\"2238375\"/><a:ext cx=\"1238250\" cy=\"4048125\"/></a:xfrm><a:prstGeom prst=\"bentConnector3\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{C40238A0-A111-4DDA-8061-FCDF5BBF9F55}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipV=\"1\"><a:off x=\"4476750\" y=\"2238375\"/><a:ext cx=\"1238250\" cy=\"4048125\"/></a:xfrm><a:prstGeom prst=\"bentConnector3\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 4.896,
@@ -8337,7 +8337,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"肘形接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{57103DB7-3AA2-4E5D-9D61-C66B715E5ACE}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipV=\"1\"><a:off x=\"4476750\" y=\"2238375\"/><a:ext cx=\"1238250\" cy=\"1428750\"/></a:xfrm><a:prstGeom prst=\"bentConnector3\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{57103DB7-3AA2-4E5D-9D61-C66B715E5ACE}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipV=\"1\"><a:off x=\"4476750\" y=\"2238375\"/><a:ext cx=\"1238250\" cy=\"1428750\"/></a:xfrm><a:prstGeom prst=\"bentConnector3\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -8439,7 +8439,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 19 / 30",
+         "t": "Slide 20 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -9005,7 +9005,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 20 / 30",
+         "t": "Slide 21 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -9379,7 +9379,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"肘形接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{0DE4F719-7636-4ABD-A5FC-0A31CBBEEE6C}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2714625\"/><a:ext cx=\"4762500\" cy=\"1000125\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{0DE4F719-7636-4ABD-A5FC-0A31CBBEEE6C}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2714625\"/><a:ext cx=\"4762500\" cy=\"1000125\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 8.333,
@@ -9391,7 +9391,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{8F1AA290-B56F-4F8B-838F-21961BD17EDD}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2714625\"/><a:ext cx=\"0\" cy=\"1000125\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{8F1AA290-B56F-4F8B-838F-21961BD17EDD}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"7620000\" y=\"2714625\"/><a:ext cx=\"0\" cy=\"1000125\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 3.125,
@@ -9403,7 +9403,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"肘形接點 9003\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{9B6BEAF7-3CB5-4542-A33E-5738F70D0EDE}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"2857500\" y=\"2714625\"/><a:ext cx=\"4762500\" cy=\"1000125\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{9B6BEAF7-3CB5-4542-A33E-5738F70D0EDE}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm flipH=\"1\"><a:off x=\"2857500\" y=\"2714625\"/><a:ext cx=\"4762500\" cy=\"1000125\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -9505,7 +9505,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 21 / 30",
+         "t": "Slide 22 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -9931,7 +9931,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 22 / 30",
+         "t": "Slide 23 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -10282,7 +10282,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 23 / 30",
+         "t": "Slide 24 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -10762,7 +10762,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 24 / 30",
+         "t": "Slide 25 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -11006,7 +11006,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"直線單箭頭接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{C98A6631-59B0-4C3F-998E-43630E56DC0C}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"9620250\" y=\"5524500\"/><a:ext cx=\"0\" cy=\"1047750\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{C98A6631-59B0-4C3F-998E-43630E56DC0C}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"9620250\" y=\"5524500\"/><a:ext cx=\"0\" cy=\"1047750\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 3.958,
@@ -11018,7 +11018,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{4F3631D4-854A-4A81-8180-8CDD21B23280}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"3619500\" y=\"4905375\"/><a:ext cx=\"1143000\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{4F3631D4-854A-4A81-8180-8CDD21B23280}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"3619500\" y=\"4905375\"/><a:ext cx=\"1143000\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 7.448,
@@ -11030,7 +11030,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"肘形接點 9003\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{A6062845-78CD-4FE0-B6E1-D8207BFCCB54}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"6810375\" y=\"3095625\"/><a:ext cx=\"2809875\" cy=\"1190625\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{A6062845-78CD-4FE0-B6E1-D8207BFCCB54}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"6810375\" y=\"3095625\"/><a:ext cx=\"2809875\" cy=\"1190625\"/></a:xfrm><a:prstGeom prst=\"bentConnector4\"><a:avLst><a:gd name=\"adj1\" fmla=\"val 0\"/><a:gd name=\"adj2\" fmla=\"val 50000\"/></a:avLst></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 9.688,
@@ -11042,7 +11042,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9005\" name=\"直線單箭頭接點 9004\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{2C6ED699-73B4-47AB-BF72-64E1EECCF02F}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"8858250\" y=\"2571750\"/><a:ext cx=\"1143000\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9005\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{2C6ED699-73B4-47AB-BF72-64E1EECCF02F}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"8858250\" y=\"2571750\"/><a:ext cx=\"1143000\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 3.958,
@@ -11054,7 +11054,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9006\" name=\"直線單箭頭接點 9005\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{A9626A5C-EEEE-4F9E-A2B7-9C7BCC79AADC}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"3619500\" y=\"2571750\"/><a:ext cx=\"1143000\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9006\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{A9626A5C-EEEE-4F9E-A2B7-9C7BCC79AADC}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"3619500\" y=\"2571750\"/><a:ext cx=\"1143000\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -11156,7 +11156,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 25 / 30",
+         "t": "Slide 26 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -11578,7 +11578,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"直線單箭頭接點 9001\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{3F4D5F95-73BD-4FB8-8E7D-6ABCBD21FE1D}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"8905875\" y=\"5357813\"/><a:ext cx=\"1190625\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9002\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{3F4D5F95-73BD-4FB8-8E7D-6ABCBD21FE1D}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"8905875\" y=\"5357813\"/><a:ext cx=\"1190625\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 5.417,
@@ -11590,7 +11590,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"直線單箭頭接點 9002\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{7352F845-7D73-4402-8740-7286DEBC3084}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4953000\" y=\"5357813\"/><a:ext cx=\"1095375\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9003\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{7352F845-7D73-4402-8740-7286DEBC3084}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4953000\" y=\"5357813\"/><a:ext cx=\"1095375\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 9.74,
@@ -11602,7 +11602,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"直線單箭頭接點 9003\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{6EB22FE7-B9BD-48E6-A62B-4F9383AEB7C4}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"8905875\" y=\"2738438\"/><a:ext cx=\"1190625\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9004\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{6EB22FE7-B9BD-48E6-A62B-4F9383AEB7C4}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"8905875\" y=\"2738438\"/><a:ext cx=\"1190625\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 5.417,
@@ -11614,7 +11614,7 @@
       "color": "D97706",
       "width": 2.25
      },
-     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9005\" name=\"直線單箭頭接點 9004\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{F06C4774-89CE-4B26-967D-28F5FAB03245}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4953000\" y=\"2738438\"/><a:ext cx=\"1095375\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
+     "xml": "<p:cxnSp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:nvCxnSpPr><p:cNvPr id=\"9005\" name=\"\"><a:extLst><a:ext uri=\"{FF2B5EF4-FFF2-40B4-BE49-F238E27FC236}\"><a16:creationId xmlns:a16=\"http://schemas.microsoft.com/office/drawing/2014/main\" xmlns=\"\" id=\"{F06C4774-89CE-4B26-967D-28F5FAB03245}\"/></a:ext></a:extLst></p:cNvPr><p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr><a:xfrm><a:off x=\"4953000\" y=\"2738438\"/><a:ext cx=\"1095375\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"straightConnector1\"><a:avLst/></a:prstGeom><a:ln w=\"28575\"><a:solidFill><a:srgbClr val=\"D97706\"/></a:solidFill><a:tailEnd type=\"triangle\" w=\"med\" len=\"med\"/></a:ln></p:spPr></p:cxnSp>"
     },
     {
      "x": 0.792,
@@ -11716,7 +11716,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 26 / 30",
+         "t": "Slide 27 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -12208,7 +12208,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 27 / 30",
+         "t": "Slide 28 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -12538,7 +12538,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 28 / 30",
+         "t": "Slide 29 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -12591,9 +12591,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -12631,9 +12631,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -12671,9 +12671,9 @@
       {
        "a": "l",
        "runs": [],
-       "dsz": 21.0,
-       "db": false,
-       "dc": "16333D",
+       "dsz": null,
+       "db": null,
+       "dc": null,
        "ln": null
       },
       {
@@ -12900,7 +12900,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 29 / 30",
+         "t": "Slide 30 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
@@ -13354,7 +13354,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Slide 30 / 30",
+         "t": "Slide 31 / 31",
          "size": 12.5,
          "bold": false,
          "color": "94A3B8",
