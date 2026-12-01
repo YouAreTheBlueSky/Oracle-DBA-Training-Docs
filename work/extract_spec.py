@@ -69,6 +69,16 @@ def extract(path):
                 "x": round(sh.left / EMU_IN, 3), "y": round(sh.top / EMU_IN, 3),
                 "w": round(sh.width / EMU_IN, 3), "h": round(sh.height / EMU_IN, 3),
             }
+            if "PICTURE" in st:
+                import base64
+                item["kind"] = "image"
+                try:
+                    item["ext"] = sh.image.ext
+                    item["b64"] = base64.b64encode(sh.image.blob).decode("ascii")
+                except Exception:
+                    item["kind"] = "skip"
+                shapes.append(item)
+                continue
             if "TABLE" in st:
                 tbl = sh.table
                 item["kind"] = "table"
