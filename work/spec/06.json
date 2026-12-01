@@ -1497,7 +1497,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 2",
+         "t": "Slide 3 / 48",
          "size": 15.0,
          "bold": true,
          "color": "64748B",
@@ -2785,7 +2785,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 3",
+         "t": "Slide 4 / 48",
          "size": 15.0,
          "bold": true,
          "color": "64748B",
@@ -3921,7 +3921,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 4",
+         "t": "Slide 5 / 48",
          "size": 15.0,
          "bold": true,
          "color": "64748B",
@@ -5115,7 +5115,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 5",
+         "t": "Slide 6 / 48",
          "size": 15.0,
          "bold": true,
          "color": "64748B",
@@ -5651,7 +5651,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 6",
+         "t": "Slide 7 / 48",
          "size": 15.0,
          "bold": true,
          "color": "64748B",
@@ -6435,7 +6435,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 7",
+         "t": "Slide 8 / 48",
          "size": 15.0,
          "bold": true,
          "color": "64748B",
@@ -8548,7 +8548,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（OS 層級觀念）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -8674,7 +8674,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 10 / 45",
+         "t": "Slide 10 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -9355,7 +9355,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（OS 工具實戰一）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -9481,7 +9481,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 11 / 45",
+         "t": "Slide 11 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -10075,7 +10075,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（OS 工具實戰二）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -10201,7 +10201,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 12 / 45",
+         "t": "Slide 12 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -10776,7 +10776,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（DB 內部成因）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -10902,7 +10902,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 13 / 45",
+         "t": "Slide 13 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -11498,7 +11498,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（DB 工具實戰一）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -11624,7 +11624,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 14 / 45",
+         "t": "Slide 14 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -12264,7 +12264,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（DB 工具實戰二）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -12390,7 +12390,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 15 / 45",
+         "t": "Slide 15 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -12946,7 +12946,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（DB 工具實戰三 — ASH 應用）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -13072,7 +13072,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 16 / 45",
+         "t": "Slide 16 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -13620,7 +13620,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（AWR 報告判讀）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -13746,7 +13746,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 17 / 45",
+         "t": "Slide 17 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -14396,7 +14396,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "PART 2  |  CPU 維度排查（實戰案例復盤）",
+         "t": "PART 2  |  CPU 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "DC2626",
@@ -14522,7 +14522,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 18 / 45",
+         "t": "Slide 18 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -15278,8 +15278,8 @@
        "a": "l",
        "runs": [
         {
-         "t": "SECTION 03  ｜  第三部分",
-         "size": 20.0,
+         "t": "SECTION 03  |  大章節過場",
+         "size": 17.5,
          "bold": false,
          "color": "C74634",
          "font": null
@@ -15310,9 +15310,9 @@
        "a": "l",
        "runs": [
         {
-         "t": "Memory 維度排查：快取、排序與 Swap 危機",
-         "size": 45.0,
-         "bold": false,
+         "t": "Part 3：Memory 維度排查（SGA / PGA 與 Swap 危機）",
+         "size": 34.0,
+         "bold": true,
          "color": "FFFFFF",
          "font": null
         }
@@ -15733,7 +15733,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -15859,7 +15859,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 17",
+         "t": "Slide 20 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -16341,7 +16341,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -16467,7 +16467,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 18",
+         "t": "Slide 21 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -17061,7 +17061,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -17187,7 +17187,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 19",
+         "t": "Slide 22 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -17847,7 +17847,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -17973,7 +17973,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 20",
+         "t": "Slide 23 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -18541,7 +18541,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -18667,7 +18667,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 21",
+         "t": "Slide 24 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -19274,7 +19274,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -19400,7 +19400,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 22",
+         "t": "Slide 25 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -20021,7 +20021,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -20147,7 +20147,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 23",
+         "t": "Slide 26 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -20943,7 +20943,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -21069,7 +21069,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 24",
+         "t": "Slide 27 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -21499,7 +21499,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "Part 3｜Memory 維度排查",
+         "t": "PART 3  |  Memory 維度排查",
          "size": 15.0,
          "bold": false,
          "color": "C74634",
@@ -21625,7 +21625,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 25",
+         "t": "Slide 28 / 48",
          "size": 12.5,
          "bold": false,
          "color": "64748B",
@@ -22909,7 +22909,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  I/O 基礎觀念",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -23067,7 +23067,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 26",
+         "t": "Slide 30 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -23685,7 +23685,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  OS 層級 I/O 排查",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -23843,7 +23843,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 27",
+         "t": "Slide 31 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -24432,7 +24432,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  OS 層級 I/O 排查",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -24590,7 +24590,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 28",
+         "t": "Slide 32 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -25140,7 +25140,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  Oracle 內部等待事件",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -25298,7 +25298,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 29",
+         "t": "Slide 33 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -25924,7 +25924,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  Oracle 內部等待事件",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -26082,7 +26082,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 30",
+         "t": "Slide 34 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -26532,7 +26532,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  DB 即時 I/O 排查",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -26690,7 +26690,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 31",
+         "t": "Slide 35 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -27380,7 +27380,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  ASH 歷史 I/O 追兇",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -27538,7 +27538,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 32",
+         "t": "Slide 36 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -28112,7 +28112,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  AWR 報告導讀",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -28270,7 +28270,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 33",
+         "t": "Slide 37 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -28797,7 +28797,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 4  |  實戰案例演練",
+         "t": "PART 4  |  I/O 維度排查",
          "size": 13.75,
          "bold": false,
          "color": "C74634",
@@ -28955,7 +28955,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 34",
+         "t": "Slide 38 / 48",
          "size": 12.5,
          "bold": false,
          "color": "475569",
@@ -30233,7 +30233,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 5  |  ASH 運作原理",
+         "t": "PART 5  |  ASH 專題與執行計畫",
          "size": 15.0,
          "bold": false,
          "color": "2563EB",
@@ -30359,7 +30359,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 40 / 45",
+         "t": "Slide 40 / 48",
          "size": 12.5,
          "bold": false,
          "color": "E2E8F0",
@@ -31012,7 +31012,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 5  |  ASH 報告實戰",
+         "t": "PART 5  |  ASH 專題與執行計畫",
          "size": 15.0,
          "bold": false,
          "color": "2563EB",
@@ -31138,7 +31138,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 41 / 45",
+         "t": "Slide 41 / 48",
          "size": 12.5,
          "bold": false,
          "color": "E2E8F0",
@@ -31886,7 +31886,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 5  |  ASH SQL 實戰",
+         "t": "PART 5  |  ASH 專題與執行計畫",
          "size": 15.0,
          "bold": false,
          "color": "2563EB",
@@ -32012,7 +32012,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 42 / 45",
+         "t": "Slide 42 / 48",
          "size": 12.5,
          "bold": false,
          "color": "E2E8F0",
@@ -32870,7 +32870,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 5  |  ASH 進階應用",
+         "t": "PART 5  |  ASH 專題與執行計畫",
          "size": 15.0,
          "bold": false,
          "color": "2563EB",
@@ -32996,7 +32996,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 43 / 45",
+         "t": "Slide 43 / 48",
          "size": 12.5,
          "bold": false,
          "color": "E2E8F0",
@@ -33724,7 +33724,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 5  |  執行計畫初探",
+         "t": "PART 5  |  ASH 專題與執行計畫",
          "size": 15.0,
          "bold": false,
          "color": "2563EB",
@@ -33850,7 +33850,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 44 / 45",
+         "t": "Slide 44 / 48",
          "size": 12.5,
          "bold": false,
          "color": "E2E8F0",
@@ -34355,7 +34355,7 @@
        "a": "c",
        "runs": [
         {
-         "t": "Part 5  |  授權合規與替代工具",
+         "t": "PART 5  |  ASH 專題與執行計畫",
          "size": 15.0,
          "bold": false,
          "color": "2563EB",
@@ -34481,7 +34481,7 @@
        "a": "r",
        "runs": [
         {
-         "t": "Slide 45 / 45",
+         "t": "Slide 45 / 48",
          "size": 12.5,
          "bold": false,
          "color": "E2E8F0",
@@ -34915,6 +34915,2006 @@
     }
    ],
    "notes": "【講師備忘稿 - Slide 40】\n身為負責任的 DBA，一定要建立授權合規觀念。很多公司買的是 Standard Edition 或沒買 Diagnostics Pack，這時就要改用免費的 Statspack 與 V$ Views。如果公司有買完整授權，OEM 的 Top Activity 畫面就是 ASH 的視覺化呈現，非常適合拿來做簡報截圖。"
+  },
+  {
+   "bg": "0F172A",
+   "shapes": [
+    {
+     "x": 0.75,
+     "y": 0.562,
+     "w": 2.438,
+     "h": 0.525,
+     "kind": "shape",
+     "fill": "1E293B",
+     "radius": 0.167,
+     "line": {
+      "color": "334155",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "Part 1 框架",
+         "size": 15.0,
+         "bold": false,
+         "color": "94A3B8",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 3.288,
+     "y": 0.562,
+     "w": 2.438,
+     "h": 0.525,
+     "kind": "shape",
+     "fill": "1E293B",
+     "radius": 0.167,
+     "line": {
+      "color": "334155",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "Part 2 CPU",
+         "size": 15.0,
+         "bold": false,
+         "color": "94A3B8",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 5.825,
+     "y": 0.562,
+     "w": 2.438,
+     "h": 0.525,
+     "kind": "shape",
+     "fill": "1E293B",
+     "radius": 0.167,
+     "line": {
+      "color": "334155",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "Part 3 Memory",
+         "size": 15.0,
+         "bold": false,
+         "color": "94A3B8",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 8.363,
+     "y": 0.562,
+     "w": 2.438,
+     "h": 0.525,
+     "kind": "shape",
+     "fill": "1E293B",
+     "radius": 0.167,
+     "line": {
+      "color": "334155",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "Part 4 I/O",
+         "size": 15.0,
+         "bold": false,
+         "color": "94A3B8",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 10.9,
+     "y": 0.562,
+     "w": 2.438,
+     "h": 0.525,
+     "kind": "shape",
+     "fill": "1E293B",
+     "radius": 0.167,
+     "line": {
+      "color": "0EA5E9",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "Part 5 ASH & Plan",
+         "size": 15.0,
+         "bold": false,
+         "color": "94A3B8",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 13.438,
+     "y": 0.562,
+     "w": 2.438,
+     "h": 0.525,
+     "kind": "shape",
+     "fill": "7C3AED",
+     "radius": 0.167,
+     "line": {
+      "color": "334155",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "Part 6 SOP",
+         "size": 15.0,
+         "bold": false,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.0,
+     "y": 1.812,
+     "w": 6.25,
+     "h": 0.562,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "SECTION 06  |  最終章（不計入 50 張正文）",
+         "size": 17.5,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.0,
+     "y": 2.438,
+     "w": 14.625,
+     "h": 1.625,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "Part 6：綜合實戰 SOP 與結訓演練（黃金 5 分鐘救火）",
+         "size": 30.0,
+         "bold": true,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "把前五個 Part 收束成可交接、可複製的值班流程",
+         "size": 20.0,
+         "bold": false,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.0,
+     "y": 4.438,
+     "w": 14.666,
+     "h": 1.688,
+     "kind": "shape",
+     "fill": "1E293B",
+     "radius": 0.05,
+     "line": {
+      "color": "F59E0B",
+      "width": 2.25
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.312,
+     "y": 4.625,
+     "w": 14.0,
+     "h": 1.375,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "💡 本章核心破冰提問（Key Question）",
+         "size": 17.5,
+         "bold": false,
+         "color": "F59E0B",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "「如果明天就要你一個人值班，接到『系統很慢』的電話，你能說出固定的五個步驟嗎？」",
+         "size": 17.5,
+         "bold": false,
+         "color": "F59E0B",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.0,
+     "y": 6.5,
+     "w": 14.625,
+     "h": 0.5,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "🛠️ 本章武器庫預告（Slide 46 ~ 48）：",
+         "size": 17.5,
+         "bold": false,
+         "color": "94A3B8",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.0,
+     "y": 7.125,
+     "w": 2.312,
+     "h": 0.688,
+     "kind": "shape",
+     "fill": "1E3A8A",
+     "radius": 0.167,
+     "line": {
+      "color": "0EA5E9",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "事件記錄表",
+         "size": 15.0,
+         "bold": false,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 3.462,
+     "y": 7.125,
+     "w": 2.312,
+     "h": 0.688,
+     "kind": "shape",
+     "fill": "1E3A8A",
+     "radius": 0.167,
+     "line": {
+      "color": "0EA5E9",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "5 分鐘時間軸",
+         "size": 15.0,
+         "bold": false,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 5.925,
+     "y": 7.125,
+     "w": 2.312,
+     "h": 0.688,
+     "kind": "shape",
+     "fill": "1E3A8A",
+     "radius": 0.167,
+     "line": {
+      "color": "0EA5E9",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "OS 指標對照表",
+         "size": 15.0,
+         "bold": false,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 8.387,
+     "y": 7.125,
+     "w": 2.312,
+     "h": 0.688,
+     "kind": "shape",
+     "fill": "1E3A8A",
+     "radius": 0.167,
+     "line": {
+      "color": "0EA5E9",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "ASH 取證清單",
+         "size": 15.0,
+         "bold": false,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 10.85,
+     "y": 7.125,
+     "w": 2.312,
+     "h": 0.688,
+     "kind": "shape",
+     "fill": "1E3A8A",
+     "radius": 0.167,
+     "line": {
+      "color": "0EA5E9",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "三段情境演練",
+         "size": 15.0,
+         "bold": false,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 13.312,
+     "y": 7.125,
+     "w": 2.312,
+     "h": 0.688,
+     "kind": "shape",
+     "fill": "1E3A8A",
+     "radius": 0.167,
+     "line": {
+      "color": "0EA5E9",
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "結訓評分標準",
+         "size": 15.0,
+         "bold": false,
+         "color": "FFFFFF",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "bg": "0F172A",
+   "shapes": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "w": 16.666,
+     "h": 0.1,
+     "kind": "shape",
+     "fill": "7C3AED",
+     "radius": 0.0,
+     "line": {
+      "color": null,
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 0.35,
+     "w": 3.125,
+     "h": 0.45,
+     "kind": "shape",
+     "fill": "EDE9FE",
+     "radius": 0.167,
+     "line": {
+      "color": null,
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "PART 6  |  黃金 5 分鐘 SOP",
+         "size": 15.0,
+         "bold": false,
+         "color": "2563EB",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 0.9,
+     "w": 15.125,
+     "h": 0.688,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "黃金 5 分鐘 SOP：五個步驟，一條時間軸",
+         "size": 30.0,
+         "bold": false,
+         "color": "F8FAFC",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 1.65,
+     "w": 15.166,
+     "h": 0.025,
+     "kind": "shape",
+     "fill": "CBD5E1",
+     "radius": 0.0,
+     "line": {
+      "color": null,
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 8.812,
+     "w": 11.25,
+     "h": 0.375,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "Oracle Database 主機效能排查實戰指南 | 初級 DBA 訓練教材",
+         "size": 12.5,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 14.375,
+     "y": 8.812,
+     "w": 1.541,
+     "h": 0.375,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "r",
+       "runs": [
+        {
+         "t": "Slide 47 / 48",
+         "size": 12.5,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 1.938,
+     "w": 4.812,
+     "h": 6.688,
+     "kind": "shape",
+     "fill": "F5F3FF",
+     "radius": 0.03,
+     "line": {
+      "color": "7C3AED",
+      "width": 1.5
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.025,
+     "y": 2.112,
+     "w": 4.263,
+     "h": 0.5,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "① 接警與確認範圍（0:00–0:30）",
+         "size": 18.75,
+         "bold": true,
+         "color": "2563EB",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.0,
+     "y": 2.65,
+     "w": 4.312,
+     "h": 5.75,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "▪ 問三件事：什麼時候開始、哪個功能慢、多少人受影響",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 記下時間點：還在發生查 V$；已結束查 ASH",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 分辨範圍：單一功能慢＝SQL 問題；全庫慢＝資源層",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 先看服務台有沒有相同告警，避免重複排查",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 一句話記錄現況：『幾點開始、慢在哪、多少人』",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 5.875,
+     "y": 1.938,
+     "w": 4.938,
+     "h": 6.688,
+     "kind": "shape",
+     "fill": "FFFFFF",
+     "radius": 0.03,
+     "line": {
+      "color": "7C3AED",
+      "width": 1.5
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 6.15,
+     "y": 2.112,
+     "w": 4.388,
+     "h": 0.5,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "② 抓現場：OS → DB（0:30–1:30）",
+         "size": 18.75,
+         "bold": true,
+         "color": "2563EB",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 6.125,
+     "y": 2.65,
+     "w": 4.438,
+     "h": 5.75,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "▪ top／vmstat：%us、%sy、%wa、si／so 哪一個在吃",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ iostat -xz 2：await 與 %util 判斷磁碟延遲",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ V$SESSION：找 Active 連線與等待事件",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 有 Diagnostics Pack 才用 ASH／AWR；SE2 用 Statspack",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 先看整體再看個別：全庫慢先查資源，單一功能慢先查 SQL",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 11.125,
+     "y": 1.938,
+     "w": 4.787,
+     "h": 6.688,
+     "kind": "shape",
+     "fill": "FFFFFF",
+     "radius": 0.03,
+     "line": {
+      "color": "7C3AED",
+      "width": 1.5
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 11.4,
+     "y": 2.112,
+     "w": 4.237,
+     "h": 0.5,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "③④⑤ 定位、取證、結案",
+         "size": 18.8,
+         "bold": true,
+         "color": "2563EB",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 11.375,
+     "y": 2.65,
+     "w": 4.312,
+     "h": 5.75,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "▪ 由 wait event 反推 resource，再鎖定 SQL_ID",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ DBMS_XPLAN 看執行計畫：全表掃描？索引失效？",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 取證：時間區間、SQL_ID、計畫雜湊值、Top Event",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 結案：寫進事件紀錄並附改善建議（調 SQL／加索引）",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 交接：把時間軸、SQL_ID、Top Event 三項寫進值班紀錄",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "bg": "0F172A",
+   "shapes": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "w": 16.666,
+     "h": 0.1,
+     "kind": "shape",
+     "fill": "7C3AED",
+     "radius": 0.0,
+     "line": {
+      "color": null,
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 0.35,
+     "w": 3.125,
+     "h": 0.45,
+     "kind": "shape",
+     "fill": "EDE9FE",
+     "radius": 0.167,
+     "line": {
+      "color": null,
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [
+        {
+         "t": "PART 6  |  結訓演練",
+         "size": 15.0,
+         "bold": false,
+         "color": "2563EB",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 0.9,
+     "w": 15.125,
+     "h": 0.688,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "結訓演練：三段真實情境，各自 10 分鐘",
+         "size": 30.0,
+         "bold": false,
+         "color": "F8FAFC",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 1.65,
+     "w": 15.166,
+     "h": 0.025,
+     "kind": "shape",
+     "fill": "CBD5E1",
+     "radius": 0.0,
+     "line": {
+      "color": null,
+      "width": 0
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 8.812,
+     "w": 11.25,
+     "h": 0.375,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "Oracle Database 主機效能排查實戰指南 | 初級 DBA 訓練教材",
+         "size": 12.5,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 14.375,
+     "y": 8.812,
+     "w": 1.541,
+     "h": 0.375,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "r",
+       "runs": [
+        {
+         "t": "Slide 48 / 48",
+         "size": 12.5,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 0.75,
+     "y": 1.938,
+     "w": 4.812,
+     "h": 6.688,
+     "kind": "shape",
+     "fill": "F5F3FF",
+     "radius": 0.03,
+     "line": {
+      "color": "7C3AED",
+      "width": 1.5
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.025,
+     "y": 2.112,
+     "w": 4.263,
+     "h": 0.5,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "情境 A：CPU 100%",
+         "size": 18.75,
+         "bold": true,
+         "color": "2563EB",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 1.0,
+     "y": 2.65,
+     "w": 4.312,
+     "h": 5.75,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "▪ 症狀：%us 95%、Load 高於核心數、DB CPU 佔 DB Time 90%",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 路徑：top 找 PID → V$PROCESS 對應 SID → V$SQL 高 CPU",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 常見元兇：全表掃描、缺少索引、未綁定變數",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 驗收：10 分鐘內指出 SQL_ID 與具體改善方案",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 追問：能不能用一個 SQL 重現？尖峰時段是否有排程",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 5.875,
+     "y": 1.938,
+     "w": 4.938,
+     "h": 6.688,
+     "kind": "shape",
+     "fill": "FFFFFF",
+     "radius": 0.03,
+     "line": {
+      "color": "7C3AED",
+      "width": 1.5
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 6.15,
+     "y": 2.112,
+     "w": 4.388,
+     "h": 0.5,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "情境 B：Swap 抖動",
+         "size": 18.75,
+         "bold": true,
+         "color": "2563EB",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 6.125,
+     "y": 2.65,
+     "w": 4.438,
+     "h": 5.75,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "▪ 症狀：si／so 不為 0、free 偏低、系統週期性卡頓",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 路徑：vmstat 確認換頁 → PGA 使用量 → Temp 溢出",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 常見元兇：PGA 失控、排序過大、SGA 吃光實體記憶體",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 驗收：說出是 SGA 過大還是 PGA 失控，並提出調整值",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 追問：重開機後仍會發生嗎？調整 PGA_AGGREGATE_LIMIT 觀察",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 11.125,
+     "y": 1.938,
+     "w": 4.787,
+     "h": 6.688,
+     "kind": "shape",
+     "fill": "FFFFFF",
+     "radius": 0.03,
+     "line": {
+      "color": "7C3AED",
+      "width": 1.5
+     },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "mid",
+     "paras": [
+      {
+       "a": "c",
+       "runs": [],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 11.4,
+     "y": 2.112,
+     "w": 4.237,
+     "h": 0.5,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "情境 C：I/O 延遲",
+         "size": 18.75,
+         "bold": true,
+         "color": "2563EB",
+         "font": null
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    },
+    {
+     "x": 11.375,
+     "y": 2.65,
+     "w": 4.312,
+     "h": 5.75,
+     "kind": "textbox",
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
+     "anchor": "top",
+     "paras": [
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "▪ 症狀：await > 20 ms、%util 接近 100%、log file sync 高",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 路徑：iostat 找熱點裝置 → 等待事件 → COMMIT 頻率",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 常見元兇：逐筆 commit、資料檔與日誌同碟、磁碟老化",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 驗收：提出批次 commit 或磁碟分離的具體建議",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      },
+      {
+       "a": null,
+       "runs": [
+        {
+         "t": "▪ 追問：換裝置或分離日誌碟後，await 是否下降",
+         "size": 16.25,
+         "bold": true,
+         "color": "1E293B",
+         "font": "Microsoft JhengHei"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": null
+      }
+     ]
+    }
+   ],
+   "notes": ""
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Oracle DBA 初階訓練教材（v2）
 
-Oracle Database 19c 初階 DBA 訓練教材，共 **10 章 248 頁**，全部為 16.67×9.38 吋（16:9）可編輯 PPTX。
+Oracle Database 19c 初階 DBA 訓練教材，共 **10 章 251 頁**，全部為 16.67×9.38 吋（16:9）可編輯 PPTX。
 另附三份參考教材：19c 安裝教學、Installation Guide（Word）、Tablespace 管理指南。
 
 ## 教材清單
@@ -13,7 +13,7 @@ Oracle Database 19c 初階 DBA 訓練教材，共 **10 章 248 頁**，全部為
 | 03 | Oracle Net Services 與連線設定 | Oracle Net Services and Connectivity | 15 | `03_Oracle_DBA_Net_Services_v2.pptx` |
 | 04 | 備份與復原 | Oracle Database Backup and Recovery | 28 | `04_Oracle_DBA_備份與復原_v2.pptx` |
 | 05 | 安全性管理 | Oracle Database Security Management | 16 | `05_Oracle_DBA_安全性管理_v2.pptx` |
-| 06 | 效能診斷與調校（五份合併） | Oracle Database Performance Tuning | 45 | `06_Oracle_DBA_效能診斷與調校_v2.pptx` |
+| 06 | 效能診斷與調校（五份合併＋Part 6） | Oracle Database Performance Tuning | 48 | `06_Oracle_DBA_效能診斷與調校_v2.pptx` |
 | 07 | 資料庫公用程式 | Oracle Database Utilities | 19 | `07_Oracle_DBA_公用程式_v2.pptx` |
 | 08 | 作業系統前置與 EM 管理工具 | Miscellaneous Oracle Database Topics | 10 | `08_Oracle_DBA_作業系統與EM工具_v2.pptx` |
 | 09 | PL/SQL 範例 | PL/SQL Samples for Oracle DBAs | 22 | `09_Oracle_DBA_PLSQL_v2.pptx` |
