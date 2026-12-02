@@ -3094,7 +3094,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "GRAMT create view TO ",
+         "t": "GRANT create view TO ",
          "size": 20.0,
          "bold": false,
          "color": "E2E8F0",

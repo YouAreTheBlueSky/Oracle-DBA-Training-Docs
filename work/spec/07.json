@@ -17,10 +17,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -41,10 +47,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -65,10 +77,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -92,7 +110,7 @@
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -132,7 +150,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -172,7 +190,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -209,10 +227,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -236,7 +260,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -273,10 +297,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -300,7 +330,7 @@
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -337,10 +367,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -364,7 +400,7 @@
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -401,10 +437,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -428,7 +470,7 @@
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -465,10 +507,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -492,7 +540,7 @@
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -535,10 +583,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -559,10 +613,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -624,7 +684,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -661,10 +721,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -688,7 +754,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -728,7 +794,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -765,10 +831,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -789,10 +861,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -864,7 +942,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -901,10 +979,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -925,10 +1009,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1000,7 +1090,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1037,10 +1127,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1061,10 +1157,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1136,7 +1238,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1173,10 +1275,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1197,10 +1305,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1272,7 +1386,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1315,10 +1429,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1339,10 +1459,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1404,7 +1530,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1441,10 +1567,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1468,7 +1600,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1508,7 +1640,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1545,10 +1677,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1569,10 +1707,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1641,10 +1785,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1665,10 +1815,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1737,10 +1893,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1761,10 +1923,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1833,10 +2001,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1857,10 +2031,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1929,10 +2109,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -1953,10 +2139,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2025,10 +2217,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2049,10 +2247,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2076,7 +2280,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2116,7 +2320,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2159,10 +2363,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2183,10 +2393,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2248,7 +2464,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2285,10 +2501,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2312,7 +2534,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2352,7 +2574,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2381,7 +2603,7 @@
      "x": 0.75,
      "y": 2.3,
      "w": 15.1,
-     "h": 5.15,
+     "h": 5.148,
      "kind": "table",
      "col_w": [
       3.2,
@@ -2534,7 +2756,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2577,10 +2799,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2601,10 +2829,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2666,7 +2900,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2703,10 +2937,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2730,7 +2970,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2770,7 +3010,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2807,10 +3047,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2831,10 +3077,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2855,10 +3107,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2879,10 +3137,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2903,10 +3167,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2930,7 +3200,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -2949,8 +3219,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -2967,54 +3237,13 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "directory_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "directory_path",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_directories",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT directory_name, directory_path FROM dba_directories;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -3027,7 +3256,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3043,7 +3272,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3059,47 +3288,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT grantee, privilege FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_tab_privs",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
-       "ln": 18.63
-      },
-      {
-       "a": null,
-       "runs": [
-        {
-         "t": "WHERE  ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "table_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " = 'DPUMP_DIR1';",
+         "t": "SELECT grantee, privilege FROM dba_tab_privs",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -3112,7 +3304,23 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
+       "runs": [
+        {
+         "t": "WHERE  table_name = 'DPUMP_DIR1';",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 18.63
+      },
+      {
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3128,7 +3336,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3144,38 +3352,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "job_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", operation, state FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_datapump_jobs",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT job_name, operation, state FROM dba_datapump_jobs;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -3188,7 +3368,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3204,7 +3384,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3220,52 +3400,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "job_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "sid",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", serial# FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_datapump_sessions",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT job_name, sid, serial# FROM dba_datapump_sessions;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -3278,7 +3416,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3294,7 +3432,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3310,59 +3448,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "ls -l /u01/app/oracle/admin/",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "orcl",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "/",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dpdump",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "   # ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dmp",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " 與 log ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "是否落地",
+         "t": "ls -l /u01/app/oracle/admin/orcl/dpdump   # dmp 與 log 是否落地",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -3370,12 +3459,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3391,7 +3480,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -3406,8 +3495,7 @@
        "dc": null,
        "ln": 18.63
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 10.55,
@@ -3421,10 +3509,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3445,10 +3539,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3517,10 +3617,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3541,10 +3647,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3613,10 +3725,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3637,10 +3755,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3709,10 +3833,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3733,10 +3863,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3805,10 +3941,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3829,6 +3971,7 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
        "a": "l",
@@ -3894,8 +4037,7 @@
        "dc": null,
        "ln": 14.88
       }
-     ],
-     "anchor": "top"
+     ]
     }
    ],
    "notes": "先讓學生理解 Data Pump 是伺服器端 API，DIRECTORY 只是它的「出入口」，才不會把本機路徑當成萬用寫法。\n\n【適用範圍】\n以 Oracle Database 19c 為敘述基準，指令取自來源文件 p.556–581 並以 19c 語法校對。SQL*Plus 與 LogMiner 的細節另章處理；Scheduler 與 dbv／adrci 為 19c 實務補充。\n\n【資料來源】\n來源 p.571–572\n\n【官方來源】\nhttps://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-overview.html\nhttps://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-export-utility.html"
@@ -3915,10 +4057,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -3939,10 +4087,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4004,7 +4158,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4041,10 +4195,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4068,7 +4228,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4108,7 +4268,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4145,10 +4305,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4169,10 +4335,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4241,10 +4413,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4265,10 +4443,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4337,10 +4521,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4361,10 +4551,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4433,10 +4629,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4457,10 +4659,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4529,10 +4737,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4553,10 +4767,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4625,10 +4845,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4649,10 +4875,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4676,7 +4908,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4716,7 +4948,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4759,10 +4991,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4783,10 +5021,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4848,7 +5092,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4885,10 +5129,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4912,7 +5162,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4952,7 +5202,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -4989,10 +5239,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5013,10 +5269,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5037,10 +5299,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5061,10 +5329,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5085,10 +5359,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5112,7 +5392,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5123,28 +5403,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "$ ",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": "sqlplus",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": " ／ ",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": "實作步驟",
+         "t": "$ sqlplus ／ 實作步驟",
          "size": null,
          "bold": true,
          "color": "CBD5E1",
@@ -5152,8 +5411,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -5170,9 +5429,10 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "-- 1) 換 schema 與 ",
@@ -5202,7 +5462,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "impdp",
@@ -5239,7 +5499,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "  REMAP_SCHEMA=",
@@ -5276,7 +5536,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -5292,7 +5552,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -5308,7 +5568,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "-- 2) ",
@@ -5331,7 +5591,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "impdp",
@@ -5368,7 +5628,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "  TABLES=employees TABLE_EXISTS_ACTION=REPLACE",
@@ -5384,7 +5644,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -5400,7 +5660,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -5416,7 +5676,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "-- 3) ",
@@ -5467,7 +5727,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "impdp",
@@ -5504,10 +5764,17 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "  SQLFILE=",
+         "t": "  ",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        },
+        {
+         "t": "SQLFILE=",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -5515,6 +5782,20 @@
         },
         {
          "t": "hr_ddl.sql",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        },
+        {
+         "t": " ",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        },
+        {
+         "t": "job_name=imp_data_20261208.log",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -5527,7 +5808,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -5543,7 +5824,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -5559,7 +5840,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "-- 4) ",
@@ -5596,7 +5877,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "SELECT ",
@@ -5639,8 +5920,7 @@
        "dc": null,
        "ln": 19.32
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 11.3,
@@ -5654,10 +5934,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5678,10 +5964,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5705,7 +5997,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5745,7 +6037,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5788,10 +6080,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5812,10 +6110,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5877,7 +6181,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5914,10 +6218,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5941,7 +6251,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -5981,7 +6291,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6018,10 +6328,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6042,10 +6358,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6066,10 +6388,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6090,10 +6418,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6114,10 +6448,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6141,10 +6481,10 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
-       "db": true,
+       "db": null,
        "dc": null,
        "ln": null
       },
@@ -6160,8 +6500,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -6178,77 +6518,13 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT owner, ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "table_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "tablespace_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_tables",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
-       "ln": 18.63
-      },
-      {
-       "a": null,
-       "runs": [
-        {
-         "t": "WHERE  owner = 'OE' AND ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "table_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " = 'EMPLOYEES';",
+         "t": "SELECT owner, table_name, tablespace_name FROM dba_tables",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -6261,7 +6537,23 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
+       "runs": [
+        {
+         "t": "WHERE  owner = 'OE' AND table_name = 'EMPLOYEES';",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 18.63
+      },
+      {
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -6277,7 +6569,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -6293,38 +6585,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "job_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", operation, state FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_datapump_jobs",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT job_name, operation, state FROM dba_datapump_jobs;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -6337,7 +6601,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -6353,7 +6617,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -6369,61 +6633,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT owner, ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "object_type",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", COUNT(*) FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_objects",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
-       "ln": 18.63
-      },
-      {
-       "a": null,
-       "runs": [
-        {
-         "t": "WHERE  owner IN ('HR','OE') GROUP BY owner, ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "object_type",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT owner, object_type, COUNT(*) FROM dba_objects",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -6436,7 +6649,23 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
+       "runs": [
+        {
+         "t": "WHERE  owner IN ('HR','OE') GROUP BY owner, object_type;",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 18.63
+      },
+      {
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -6452,7 +6681,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -6468,45 +6697,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "ls -l /u01/app/oracle/admin/",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "orcl",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "/",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dpdump",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "/",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "hr_ddl.sql",
+         "t": "ls -l /u01/app/oracle/admin/orcl/dpdump/hr_ddl.sql",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -6514,12 +6708,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -6535,7 +6729,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -6550,8 +6744,7 @@
        "dc": null,
        "ln": 18.63
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 10.55,
@@ -6565,10 +6758,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6589,10 +6788,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6661,10 +6866,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6685,10 +6896,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6757,10 +6974,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6781,10 +7004,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6853,10 +7082,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6877,10 +7112,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6949,10 +7190,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -6973,6 +7220,7 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
        "a": "l",
@@ -7038,8 +7286,7 @@
        "dc": null,
        "ln": 14.88
       }
-     ],
-     "anchor": "top"
+     ]
     }
    ],
    "notes": "匯入的風險遠高於匯出，這頁把「重對映」與「已存在的表格怎麼辦」拆成兩組參數講，並用 SQLFILE 當安全網。\n\n【適用範圍】\n以 Oracle Database 19c 為敘述基準，指令取自來源文件 p.556–581 並以 19c 語法校對。SQL*Plus 與 LogMiner 的細節另章處理；Scheduler 與 dbv／adrci 為 19c 實務補充。\n\n【資料來源】\n來源 p.574–576\n\n【官方來源】\nhttps://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-overview.html\nhttps://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump-export-utility.html"
@@ -7059,10 +7306,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7083,10 +7336,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7148,7 +7407,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7185,10 +7444,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7212,7 +7477,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7252,7 +7517,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7289,10 +7554,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7313,10 +7584,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7385,10 +7662,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7409,10 +7692,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7481,10 +7770,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7505,10 +7800,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7577,10 +7878,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7601,10 +7908,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7673,10 +7986,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7697,10 +8016,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7769,10 +8094,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7793,10 +8124,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7820,7 +8157,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7860,7 +8197,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7903,10 +8240,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7927,10 +8270,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -7992,7 +8341,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8029,10 +8378,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8056,7 +8411,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8096,7 +8451,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8133,10 +8488,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8157,10 +8518,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8181,10 +8548,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8205,10 +8578,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8229,10 +8608,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8256,10 +8641,10 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
-       "db": true,
+       "db": null,
        "dc": null,
        "ln": null
       },
@@ -8267,28 +8652,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "$ ",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": "sqlplus",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": " ／ ",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": "實作步驟",
+         "t": "$ sqlplus ／ 實作步驟",
          "size": null,
          "bold": true,
          "color": "CBD5E1",
@@ -8296,8 +8660,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -8314,9 +8678,10 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "-- ",
@@ -8353,7 +8718,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -8369,7 +8734,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "OPTIONS (ERRORS=0)",
@@ -8385,7 +8750,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "LOAD DATA",
@@ -8401,7 +8766,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "INFILE '/u01/app/oracle/load/persons.dat'",
@@ -8417,7 +8782,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "BADFILE '/u01/app/oracle/load/",
@@ -8447,7 +8812,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "INTO TABLE ",
@@ -8477,7 +8842,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "FIELDS TERMINATED BY X'9' TRAILING NULLCOLS",
@@ -8493,7 +8858,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "( id INTEGER EXTERNAL, ",
@@ -8523,7 +8888,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "  rate FLOAT EXTERNAL, ",
@@ -8553,7 +8918,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -8569,7 +8934,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -8585,7 +8950,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "-- ",
@@ -8608,7 +8973,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "$ ",
@@ -8666,7 +9031,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -8682,7 +9047,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -8697,8 +9062,7 @@
        "dc": null,
        "ln": 19.32
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 11.3,
@@ -8712,10 +9076,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8736,10 +9106,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8763,7 +9139,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8803,7 +9179,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8846,10 +9222,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8870,10 +9252,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8935,7 +9323,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8972,10 +9360,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -8999,7 +9393,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9039,7 +9433,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9076,10 +9470,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9100,10 +9500,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9124,10 +9530,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9148,10 +9560,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9172,10 +9590,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9199,7 +9623,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9218,8 +9642,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -9236,40 +9660,13 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "ls -l /u01/app/oracle/load/persons.*   # ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "bad／dsc",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "應為",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " 0 bytes",
+         "t": "ls -l /u01/app/oracle/load/persons.*   # bad／dsc 應為 0 bytes",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -9282,7 +9679,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9298,7 +9695,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9314,7 +9711,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "tail -20 /u01/app/oracle/load/persons.log",
@@ -9330,7 +9727,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9346,7 +9743,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9362,24 +9759,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT COUNT(*) loaded FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "hr.persons",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT COUNT(*) loaded FROM hr.persons;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -9392,7 +9775,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9408,7 +9791,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9424,52 +9807,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT owner, ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "table_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "type_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_external_tables",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT owner, table_name, type_name FROM dba_external_tables;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -9482,7 +9823,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9498,7 +9839,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9514,38 +9855,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT COUNT(*) ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "ext_rows",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "hr.persons_ext",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT COUNT(*) ext_rows FROM hr.persons_ext;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -9558,7 +9871,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9574,7 +9887,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9590,52 +9903,10 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "table_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "num_rows",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_tables",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " WHERE owner = 'HR';",
+         "t": "SELECT table_name, num_rows FROM dba_tables WHERE owner = 'HR';",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -9648,7 +9919,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9664,7 +9935,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -9679,8 +9950,7 @@
        "dc": null,
        "ln": 18.63
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 10.55,
@@ -9694,10 +9964,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9718,10 +9994,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9790,10 +10072,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9814,10 +10102,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9886,10 +10180,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9910,10 +10210,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -9982,10 +10288,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10006,10 +10318,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10078,10 +10396,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10102,6 +10426,7 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
        "a": "l",
@@ -10167,8 +10492,7 @@
        "dc": null,
        "ln": 14.88
       }
-     ],
-     "anchor": "top"
+     ]
     }
    ],
    "notes": "學生常把 SQL*Loader 當成「按下去就會進資料」；這頁強調控制檔三要素與兩個輸出檔，把除錯變成標準動作。\n\n【適用範圍】\nLinux 與 Windows 皆適用；外部表需 9i 以上，19c 另支援 ORACLE_DATAPUMP 與 ORACLE_BIGDATA 驅動程式。\n\n【資料來源】\n來源 p.563–566\n\n【官方來源】\nhttps://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-sql-loader-control-file-contents.html"
@@ -10188,10 +10512,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10212,10 +10542,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10277,7 +10613,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10314,10 +10650,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10341,7 +10683,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10381,7 +10723,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10418,10 +10760,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10442,10 +10790,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10514,10 +10868,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10538,10 +10898,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10610,10 +10976,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10634,10 +11006,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10706,10 +11084,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10730,10 +11114,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10802,10 +11192,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10826,10 +11222,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10898,10 +11300,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10922,10 +11330,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10949,7 +11363,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -10989,7 +11403,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11032,10 +11446,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11056,10 +11476,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11121,7 +11547,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11158,10 +11584,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11185,7 +11617,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11225,7 +11657,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11262,10 +11694,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11286,10 +11724,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11310,10 +11754,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11334,10 +11784,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11358,10 +11814,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11385,7 +11847,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11396,28 +11858,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "$ ",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": "sqlplus",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": " ／ ",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": "實作步驟",
+         "t": "$ sqlplus ／ 實作步驟",
          "size": null,
          "bold": true,
          "color": "CBD5E1",
@@ -11425,8 +11866,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -11443,47 +11884,13 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "-- 1) ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "建立每日",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " 02:00 ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "執行的",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " job ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "並直接啟用",
+         "t": "-- 1) 建立每日 02:00 執行的 job 並直接啟用",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -11491,12 +11898,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "BEGIN",
@@ -11512,7 +11919,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "  DBMS_SCHEDULER.CREATE_JOB(",
@@ -11528,38 +11935,10 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "    ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "job_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " => 'HR_STATS_JOB', ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "job_type",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " => 'PLSQL_BLOCK',",
+         "t": "    job_name => 'HR_STATS_JOB', job_type => 'PLSQL_BLOCK',",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -11572,38 +11951,10 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "    ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "job_action",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " => 'BEGIN ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "hr.gather_stats",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "; END;',",
+         "t": "    job_action => 'BEGIN hr.gather_stats; END;',",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -11616,24 +11967,10 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "    ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "repeat_interval",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " => 'FREQ=DAILY;BYHOUR=2;BYMINUTE=0',",
+         "t": "    repeat_interval => 'FREQ=DAILY;BYHOUR=2;BYMINUTE=0',",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -11646,7 +11983,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "    enabled => TRUE);",
@@ -11662,7 +11999,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "END;",
@@ -11678,7 +12015,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "/",
@@ -11694,7 +12031,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -11710,7 +12047,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -11726,17 +12063,10 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "-- 2) ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "檢視狀態與下次執行時間",
+         "t": "-- 2) 檢視狀態與下次執行時間",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -11744,57 +12074,15 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "job_name",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ", state, ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "next_run_date",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dba_scheduler_jobs",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "SELECT job_name, state, next_run_date FROM dba_scheduler_jobs;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -11806,8 +12094,7 @@
        "dc": null,
        "ln": 19.32
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 11.3,
@@ -11821,10 +12108,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11845,10 +12138,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11872,7 +12171,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11912,7 +12211,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11955,10 +12254,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -11979,10 +12284,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12044,7 +12355,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12081,10 +12392,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12108,7 +12425,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12148,7 +12465,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12185,10 +12502,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12209,10 +12532,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12233,10 +12562,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12257,10 +12592,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12281,10 +12622,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12308,10 +12655,10 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
-       "db": true,
+       "db": null,
        "dc": null,
        "ln": null
       },
@@ -12327,8 +12674,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -12345,9 +12692,10 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "SELECT ",
@@ -12386,12 +12734,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "FROM ",
@@ -12421,15 +12769,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
-       "runs": [],
-       "dsz": null,
-       "db": null,
-       "dc": "E2E8F0",
-       "ln": 18.63
-      },
-      {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": false,
@@ -12437,7 +12777,15 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
+       "runs": [],
+       "dsz": null,
+       "db": false,
+       "dc": "E2E8F0",
+       "ln": 18.63
+      },
+      {
+       "a": "l",
        "runs": [
         {
          "t": "SELECT ",
@@ -12476,12 +12824,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "FROM ",
@@ -12504,7 +12852,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "ORDER  BY ",
@@ -12521,14 +12869,7 @@
          "font": "Consolas"
         },
         {
-         "t": " DESC FETCH FIRST 3 ROWS ONLY",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": " DESC FETCH FIRST 3 ROWS ONLY;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -12536,20 +12877,20 @@
         }
        ],
        "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 18.63
+      },
+      {
+       "a": "l",
+       "runs": [],
+       "dsz": null,
        "db": false,
        "dc": "E2E8F0",
        "ln": 18.63
       },
       {
-       "a": null,
-       "runs": [],
-       "dsz": null,
-       "db": null,
-       "dc": "E2E8F0",
-       "ln": 18.63
-      },
-      {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -12560,12 +12901,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "SELECT ",
@@ -12604,12 +12945,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "FROM ",
@@ -12639,7 +12980,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": false,
@@ -12647,7 +12988,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -12658,12 +12999,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "SELECT ",
@@ -12702,12 +13043,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "FROM ",
@@ -12736,8 +13077,7 @@
        "dc": null,
        "ln": 18.63
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 10.55,
@@ -12751,10 +13091,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12775,10 +13121,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12847,10 +13199,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12871,10 +13229,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12943,10 +13307,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -12967,10 +13337,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13039,10 +13415,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13063,10 +13445,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13135,10 +13523,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13159,6 +13553,7 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
        "a": "l",
@@ -13224,8 +13619,7 @@
        "dc": null,
        "ln": 14.88
       }
-     ],
-     "anchor": "top"
+     ]
     }
    ],
    "notes": "排程章節的重點不是記語法，而是讓學生知道 job／program／schedule／window 四者的分工，以及如何驗證它真的跑了。\n\n【適用範圍】\n19c 內建 Scheduler 與自動維護任務（autotask）並存；job 需 CREATE JOB 權限。\n\n【資料來源】\n19c 實務補充（來源文件未涵蓋）\n\n【官方來源】\nhttps://docs.oracle.com/en/database/oracle/oracle-database/19/admin/scheduling-jobs-with-oracle-scheduler.html"
@@ -13245,10 +13639,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13269,10 +13669,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13334,7 +13740,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13371,10 +13777,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13398,7 +13810,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13438,7 +13850,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13475,10 +13887,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13499,10 +13917,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13571,10 +13995,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13595,10 +14025,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13667,10 +14103,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13691,10 +14133,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13763,10 +14211,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13787,10 +14241,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13859,10 +14319,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13883,10 +14349,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13955,10 +14427,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -13979,10 +14457,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14006,7 +14490,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14046,7 +14530,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14089,10 +14573,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14113,10 +14603,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14178,7 +14674,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14215,10 +14711,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14242,7 +14744,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14282,7 +14784,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14319,10 +14821,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14343,10 +14851,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14367,10 +14881,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14391,10 +14911,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14415,10 +14941,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -14442,10 +14974,10 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
-       "db": true,
+       "db": null,
        "dc": null,
        "ln": null
       },
@@ -14453,28 +14985,7 @@
        "a": "l",
        "runs": [
         {
-         "t": "$ ",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": "sqlplus",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": " ／ ",
-         "size": null,
-         "bold": true,
-         "color": "CBD5E1",
-         "font": "Microsoft JhengHei"
-        },
-        {
-         "t": "實作步驟",
+         "t": "$ sqlplus ／ 實作步驟",
          "size": null,
          "bold": true,
          "color": "CBD5E1",
@@ -14482,8 +14993,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -14500,77 +15011,13 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "-- 1) ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dbv：不開資料庫，直接驗證資料檔區塊",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
-       "ln": 19.32
-      },
-      {
-       "a": null,
-       "runs": [
-        {
-         "t": "$ ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "dbv",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " file=/u01/",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "oradata",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "/prod1/users01.dbf ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "blocksize",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "=8192",
+         "t": "-- 1) dbv：不開資料庫，直接驗證資料檔區塊",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -14583,15 +15030,23 @@
        "ln": 19.32
       },
       {
-       "a": null,
-       "runs": [],
+       "a": "l",
+       "runs": [
+        {
+         "t": "$ dbv file=/u01/oradata/prod1/users01.dbf blocksize=8192",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
        "dsz": null,
        "db": null,
-       "dc": "E2E8F0",
+       "dc": null,
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": false,
@@ -14599,200 +15054,103 @@
        "ln": 19.32
       },
       {
-       "a": null,
-       "runs": [
-        {
-         "t": "-- 2) ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "adrci：定位",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " alert log",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": null,
-       "dc": null,
-       "ln": 19.32
-      },
-      {
-       "a": null,
-       "runs": [
-        {
-         "t": "$ ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "adrci",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
-       "ln": 19.32
-      },
-      {
-       "a": null,
-       "runs": [
-        {
-         "t": "adrci",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "> show homes",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": null,
-       "dc": null,
-       "ln": 19.32
-      },
-      {
-       "a": null,
-       "runs": [
-        {
-         "t": "adrci",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "> set ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "homepath",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "diag",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "/",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "rdbms",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "/",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "orcl",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "/ORCL",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": null,
-       "dc": null,
-       "ln": 19.32
-      },
-      {
-       "a": null,
-       "runs": [
-        {
-         "t": "adrci",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "> show alert -tail ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "30",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        }
-       ],
-       "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
-       "ln": 19.32
-      },
-      {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
-       "db": null,
+       "db": false,
        "dc": "E2E8F0",
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
+       "runs": [
+        {
+         "t": "-- 2) adrci：定位 alert log",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 19.32
+      },
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "$ adrci",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 19.32
+      },
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "adrci> show homes",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 19.32
+      },
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "adrci> set homepath diag/rdbms/orcl/ORCL",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 19.32
+      },
+      {
+       "a": "l",
+       "runs": [
+        {
+         "t": "adrci> show alert -tail 30",
+         "size": null,
+         "bold": false,
+         "color": "E2E8F0",
+         "font": "Consolas"
+        }
+       ],
+       "dsz": null,
+       "db": null,
+       "dc": null,
+       "ln": 19.32
+      },
+      {
+       "a": "l",
+       "runs": [],
+       "dsz": null,
+       "db": false,
+       "dc": "E2E8F0",
+       "ln": 19.32
+      },
+      {
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -14803,29 +15161,15 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "-- 3) ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "蒐集診斷包，交",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " Oracle Support",
+         "t": "-- 3) 蒐集診斷包，交 Oracle Support",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -14838,38 +15182,10 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "adrci",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "> ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "ips",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " pack problem 1 in /",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "tmp",
+         "t": "adrci> ips pack problem 1 in /tmp",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -14877,12 +15193,12 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": false,
@@ -14890,7 +15206,7 @@
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -14901,22 +15217,15 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "-- 4) ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "資料庫端記錄的壞塊",
+         "t": "-- 4) 資料庫端記錄的壞塊",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -14924,29 +15233,15 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "SELECT file#, block#, ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "corruption_type",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": " ",
+         "t": "SELECT file#, block#, corruption_type ",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -14954,29 +15249,15 @@
         }
        ],
        "dsz": null,
-       "db": false,
-       "dc": "E2E8F0",
+       "db": null,
+       "dc": null,
        "ln": 19.32
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
-         "t": "FROM ",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": "v$database_block_corruption",
-         "size": null,
-         "bold": false,
-         "color": "E2E8F0",
-         "font": "Consolas"
-        },
-        {
-         "t": ";",
+         "t": "FROM v$database_block_corruption;",
          "size": null,
          "bold": false,
          "color": "E2E8F0",
@@ -14988,8 +15269,7 @@
        "dc": null,
        "ln": 19.32
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 11.3,
@@ -15003,10 +15283,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15027,10 +15313,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15054,7 +15346,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15094,7 +15386,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15137,10 +15429,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15161,10 +15459,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15226,7 +15530,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15263,10 +15567,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15290,7 +15600,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15330,7 +15640,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15367,10 +15677,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15391,10 +15707,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15415,10 +15737,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15439,10 +15767,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15463,10 +15797,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15490,7 +15830,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15509,8 +15849,8 @@
         }
        ],
        "dsz": null,
-       "db": true,
-       "dc": "CBD5E1",
+       "db": null,
+       "dc": null,
        "ln": 17.16
       }
      ]
@@ -15527,9 +15867,10 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "$ ",
@@ -15587,7 +15928,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -15603,7 +15944,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "adrci",
@@ -15626,7 +15967,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -15642,7 +15983,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "adrci",
@@ -15721,7 +16062,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -15737,7 +16078,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "adrci",
@@ -15760,7 +16101,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -15776,7 +16117,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -15792,7 +16133,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "SELECT file#, block#, ",
@@ -15822,7 +16163,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": "FROM ",
@@ -15852,7 +16193,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -15868,7 +16209,7 @@
        "ln": 18.63
       },
       {
-       "a": null,
+       "a": "l",
        "runs": [
         {
          "t": " ",
@@ -15883,8 +16224,7 @@
        "dc": null,
        "ln": 18.63
       }
-     ],
-     "anchor": "top"
+     ]
     },
     {
      "x": 10.55,
@@ -15898,10 +16238,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15922,10 +16268,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -15994,10 +16346,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16018,10 +16376,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16090,10 +16454,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16114,10 +16484,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16186,10 +16562,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16210,10 +16592,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16282,10 +16670,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16306,6 +16700,7 @@
       "tIns": 0.0,
       "bIns": 0.0
      },
+     "anchor": "top",
      "paras": [
       {
        "a": "l",
@@ -16371,8 +16766,7 @@
        "dc": null,
        "ln": 14.88
       }
-     ],
-     "anchor": "top"
+     ]
     }
    ],
    "notes": "診斷頁的價值在「先確定壞在哪一層」；dbv 便宜且不影響生產，適合當第一步，adrci 則負責把證據收齊。\n\n【適用範圍】\ndbv 與 adrci 皆為作業系統命令，需以 oracle 帳號執行；Windows 版本參數相同。\n\n【資料來源】\n19c 實務補充（來源文件未涵蓋）\n\n【官方來源】\nhttps://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/toc.htm"
@@ -16392,10 +16786,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16416,10 +16816,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16481,7 +16887,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16518,10 +16924,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16545,7 +16957,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16585,7 +16997,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16622,10 +17034,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16646,10 +17064,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16718,10 +17142,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16742,10 +17172,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16814,10 +17250,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16838,10 +17280,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16910,10 +17358,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -16934,10 +17388,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17006,10 +17466,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17030,10 +17496,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17105,7 +17577,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17126,7 +17598,7 @@
        "dsz": null,
        "db": null,
        "dc": null,
-       "ln": 16.9
+       "ln": 16.89
       }
      ]
     }
@@ -17148,10 +17620,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17172,10 +17650,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17237,7 +17721,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17274,10 +17758,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17301,7 +17791,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17341,7 +17831,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17381,7 +17871,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17418,10 +17908,16 @@
       "color": null,
       "width": 0
      },
+     "ins": {
+      "lIns": 0.0,
+      "rIns": 0.0,
+      "tIns": 0.0,
+      "bIns": 0.0
+     },
      "anchor": "mid",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17445,7 +17941,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17485,7 +17981,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17525,7 +18021,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17565,7 +18061,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
@@ -17605,7 +18101,7 @@
      "anchor": "top",
      "paras": [
       {
-       "a": null,
+       "a": "l",
        "runs": [],
        "dsz": null,
        "db": null,
